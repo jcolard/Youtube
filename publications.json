@@ -1,5 +1,131 @@
 [
   {
+    "video_id": "X_EQfUndRcI",
+    "titre": "Ce qui va changer pour vous avec l’interdiction des réseaux aux jeunes",
+    "chaine": "@hugodecrypteactus",
+    "date": "2026-07-22",
+    "url_miniature": "https://img.youtube.com/vi/X_EQfUndRcI/maxresdefault.jpg",
+    "duree": "N/A",
+    "resume": "Résumé non disponible pour cette vidéo (\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=X_EQfUndRcI! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!)."
+  },
+  {
+    "video_id": "EiiaNwHHiCI",
+    "titre": "Ce jeune homme s’est suicidé en Isère après des années d’humiliations racistes",
+    "chaine": "@hugodecrypteactus",
+    "date": "2026-07-22",
+    "url_miniature": "https://img.youtube.com/vi/EiiaNwHHiCI/maxresdefault.jpg",
+    "duree": "N/A",
+    "resume": "Résumé non disponible pour cette vidéo (\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=EiiaNwHHiCI! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!)."
+  },
+  {
+    "video_id": "gyfRN6fjrvY",
+    "titre": "La maison natale d’Adolf Hitler transformée en commissariat en Autriche",
+    "chaine": "@lemondefr",
+    "date": "2026-07-22",
+    "url_miniature": "https://img.youtube.com/vi/gyfRN6fjrvY/maxresdefault.jpg",
+    "duree": "N/A",
+    "resume": "Résumé non disponible pour cette vidéo (\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=gyfRN6fjrvY! This is most likely caused by:\n\nNo transcripts were found for any of the requested language codes: ['fr', 'fr-FR', 'en']\n\nFor this video (gyfRN6fjrvY) transcripts are available in the following languages:\n\n(MANUALLY CREATED)\nNone\n\n(GENERATED)\n - de (\"German (auto-generated)\")[TRANSLATABLE]\n\n(TRANSLATION LANGUAGES)\n - en (\"English\")\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!)."
+  },
+  {
+    "video_id": "zHsjFT4YA2Y",
+    "titre": "Violences policières : la mort d'un homme suscite l'indignation en Italie",
+    "chaine": "@lemondefr",
+    "date": "2026-07-22",
+    "url_miniature": "https://img.youtube.com/vi/zHsjFT4YA2Y/maxresdefault.jpg",
+    "duree": "N/A",
+    "resume": "Résumé non disponible pour cette vidéo (\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=zHsjFT4YA2Y! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!)."
+  },
+  {
+    "video_id": "WmZsFS5UXKQ",
+    "titre": "Cambriolage du Louvre : la galerie d’Apollon rouvre ses portes au public",
+    "chaine": "@lemondefr",
+    "date": "2026-07-22",
+    "url_miniature": "https://img.youtube.com/vi/WmZsFS5UXKQ/maxresdefault.jpg",
+    "duree": "N/A",
+    "resume": "Résumé non disponible pour cette vidéo (\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=WmZsFS5UXKQ! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!)."
+  },
+  {
+    "video_id": "ILk2Z-2rjes",
+    "titre": "Even Monitors Have Ads Now",
+    "chaine": "@SAMTIME",
+    "date": "2026-07-22",
+    "url_miniature": "https://img.youtube.com/vi/ILk2Z-2rjes/maxresdefault.jpg",
+    "duree": "N/A",
+    "resume": "Résumé non disponible pour cette vidéo (\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=ILk2Z-2rjes! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!)."
+  },
+  {
+    "video_id": "iKDWPvyOOBo",
+    "titre": "L'ÉDITION INDÉPENDANTE EST EN DANGER DE MORT",
+    "chaine": "@blastinfo",
+    "date": "2026-07-22",
+    "url_miniature": "https://img.youtube.com/vi/iKDWPvyOOBo/maxresdefault.jpg",
+    "duree": "N/A",
+    "resume": "Résumé non disponible pour cette vidéo (\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=iKDWPvyOOBo! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!)."
+  },
+  {
+    "video_id": "Ps2rEY_VRV0",
+    "titre": "La Chine prépare une révolution : le médicament",
+    "chaine": "@LesEchosTV",
+    "date": "2026-07-22",
+    "url_miniature": "https://img.youtube.com/vi/Ps2rEY_VRV0/maxresdefault.jpg",
+    "duree": "N/A",
+    "resume": "Résumé non disponible pour cette vidéo (\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=Ps2rEY_VRV0! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!)."
+  },
+  {
+    "video_id": "rNnZrfxtwsE",
+    "titre": "Produits issus des colonies israéliennes : les Pays-Bas décrètent un embargo",
+    "chaine": "@LesEchosTV",
+    "date": "2026-07-22",
+    "url_miniature": "https://img.youtube.com/vi/rNnZrfxtwsE/maxresdefault.jpg",
+    "duree": "N/A",
+    "resume": "Résumé non disponible pour cette vidéo (\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=rNnZrfxtwsE! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!)."
+  },
+  {
+    "video_id": "_Y4ww1bmbxI",
+    "titre": "En Inde, un léopard entre dans un magasin d’alcool et attaque le propriétaire.",
+    "chaine": "@BrutFR",
+    "date": "2026-07-22",
+    "url_miniature": "https://img.youtube.com/vi/_Y4ww1bmbxI/maxresdefault.jpg",
+    "duree": "N/A",
+    "resume": "Résumé non disponible pour cette vidéo (\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=_Y4ww1bmbxI! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!)."
+  },
+  {
+    "video_id": "G-1NVYxEt7c",
+    "titre": "Kaylee Hottle, actrice de \"Godzilla\", est décédée à 18 ans dans un accident de voiture.",
+    "chaine": "@BrutFR",
+    "date": "2026-07-22",
+    "url_miniature": "https://img.youtube.com/vi/G-1NVYxEt7c/maxresdefault.jpg",
+    "duree": "N/A",
+    "resume": "Résumé non disponible pour cette vidéo (\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=G-1NVYxEt7c! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!)."
+  },
+  {
+    "video_id": "3toKdw0PiyQ",
+    "titre": "Le rabatteur présumé de Jeffrey Epstein a été retrouvé mort près de chez lui à Colombes.",
+    "chaine": "@BrutFR",
+    "date": "2026-07-22",
+    "url_miniature": "https://img.youtube.com/vi/3toKdw0PiyQ/maxresdefault.jpg",
+    "duree": "N/A",
+    "resume": "Résumé non disponible pour cette vidéo (\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=3toKdw0PiyQ! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!)."
+  },
+  {
+    "video_id": "P430laicbw8",
+    "titre": "Il y a 15 ans, Anders Breivik assassinait 77 personnes",
+    "chaine": "@BrutFR",
+    "date": "2026-07-22",
+    "url_miniature": "https://img.youtube.com/vi/P430laicbw8/maxresdefault.jpg",
+    "duree": "N/A",
+    "resume": "Résumé non disponible pour cette vidéo (\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=P430laicbw8! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!)."
+  },
+  {
+    "video_id": "o97EWr2vYzw",
+    "titre": "L’audience du rappeur D4vd, accusé du meurtre d’une adolescente, s’est ouverte.",
+    "chaine": "@BrutFR",
+    "date": "2026-07-22",
+    "url_miniature": "https://img.youtube.com/vi/o97EWr2vYzw/maxresdefault.jpg",
+    "duree": "N/A",
+    "resume": "Résumé non disponible pour cette vidéo (\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=o97EWr2vYzw! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!)."
+  },
+  {
     "titre": "Ce qui va changer pour vous avec l’interdiction des réseaux aux jeunes",
     "url_miniature": "https://img.youtube.com/vi/X_EQfUndRcI/maxresdefault.jpg",
     "resume": "C'est une première en Europe. Le Parlement français a adopté ce mardi une loi interdisant les réseaux sociaux au moins de 15 ans qui devrai être appliqué dès la rentrée de septembre 2026.\n\nSelon eux, plutôt que d'interdire les réseaux sociaux, il faudrait surtout encadrer leur fonctionnement avec par exemple le scroll infini ou les notifications conçues pour capter l'attention. On suivra évidemment tout ça.\n\nLe gouvernement a notamment proposé d'instaurer la prison à perpétuité pour les auteurs de viol en série commis sur des mineurs de moins de 15 ans. Je vous mets le lien de la cagnotte en description si ça vous intéresse.",
