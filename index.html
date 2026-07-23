@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>YouTube - HugoDécrypte Actus</title>
+  
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    :root {
+      --yt-bg: #0f0f0f;
+      --yt-surface: #1f1f1f;
+      --yt-card-bg: #181818;
+      --yt-border: #2c2c2c;
+      --yt-text-primary: #f1f1f1;
+      --yt-text-secondary: #aaaaaa;
+      --yt-red: #ff0000;
+      --yt-red-hover: #cc0000;
+      --yt-chip-bg: #272727;
+      --yt-chip-active-bg: #f1f1f1;
+      --yt-chip-active-text: #0f0f0f;
+      --yt-badge-bg: rgba(0, 0, 0, 0.8);
+      --yt-shadow: 0 4px 20px rgba(0,0,0,0.5);
+      --yt-accent-blue: #3ea6ff;
+      --yt-radius: 12px;
+    }
+
+    [data-theme="light"] {
+      --yt-bg: #f9f9f9;
+      --yt-surface: #ffffff;
+      --yt-card-bg: #ffffff;
+      --yt-border: #e5e5e5;
+      --yt-text-primary: #0f0f0f;
+      --yt-text-secondary: #606060;
+      --yt-chip-bg: #f2f2f2;
+      --yt-chip-active-bg: #0f0f0f;
+      --yt-chip-active-text: #ffffff;
+      --yt-badge-bg: rgba(0, 0, 0, 0.75);
+      --yt-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--yt-bg);
+      color: var(--yt-text-primary);
+      line-height: 1.4;
+      padding-bottom: 70px;
+      padding-top: 110px;
+      overflow-x: hidden;
+    }
+
+    /* Fixed Top App Bar */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 56px;
+      background-color: var(--yt-bg);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 16px;
+      z-index: 1000;
+      border-bottom: 1px solid var(--yt-border);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      color: var(--yt-text-primary);
+      font-weight: 700;
+      font-size: 1.15rem;
+      letter-spacing: -0.5px;
+    }
+
+    .brand-icon {
+      background-color: var(--yt-red);
+      color: white;
+      width: 30px;
+      height: 22px;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .icon-btn {
+      background: none;
+      border: none;
+      color: var(--yt-text-primary);
+      font-size: 1.1rem;
+      cursor: pointer;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.2s;
+    }
+
+    .icon-btn:active {
+      background-color: var(--yt-chip-bg);
+    }
+
+    .avatar {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #e52d27, #b31217);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 13px;
+    }
+
+    /* Search Bar Overlay */
+    .search-container {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 56px;
+      background-color: var(--yt-bg);
+      display: flex;
+      align-items: center;
+      padding: 0 12px;
+      gap: 10px;
+      z-index: 1010;
+      transform: translateY(-100%);
+      transition: transform 0.25s cubic-bezier(0.1, 0.9, 0.2, 1);
+      border-bottom: 1px solid var(--yt-border);
+    }
+
+    .search-container.active {
+      transform: translateY(0);
+    }
+
+    .search-input-wrapper {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      background-color: var(--yt-surface);
+      border: 1px solid var(--yt-border);
+      border-radius: 20px;
+      padding: 0 14px;
+      height: 40px;
+    }
+
+    .search-input-wrapper input {
+      width: 100%;
+      background: none;
+      border: none;
+      color: var(--yt-text-primary);
+      font-size: 0.95rem;
+      outline: none;
+    }
+
+    /* Category Chips Slider */
+    .chips-wrapper {
+      position: fixed;
+      top: 56px;
+      left: 0;
+      right: 0;
+      height: 50px;
+      background-color: var(--yt-bg);
+      display: flex;
+      align-items: center;
+      padding: 0 12px;
+      gap: 8px;
+      overflow-x: auto;
+      white-space: nowrap;
+      z-index: 990;
+      border-bottom: 1px solid var(--yt-border);
+      scrollbar-width: none;
+    }
+
+    .chips-wrapper::-webkit-scrollbar {
+      display: none;
+    }
+
+    .chip {
+      background-color: var(--yt-chip-bg);
+      color: var(--yt-text-primary);
+      border: none;
+      padding: 7px 14px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s;
+      flex-shrink: 0;
+    }
+
+    .chip.active {
+      background-color: var(--yt-chip-active-bg);
+      color: var(--yt-chip-active-text);
+    }
+
+    /* Channel Header Banner */
+    .channel-banner {
+      margin: 12px 16px;
+      padding: 16px;
+      background: linear-gradient(135deg, rgba(230, 33, 23, 0.15), rgba(0,0,0,0.4));
+      border: 1px solid rgba(230, 33, 23, 0.25);
+      border-radius: var(--yt-radius);
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .channel-avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--yt-red);
+    }
+
+    .channel-info h2 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .verified-icon {
+      color: var(--yt-text-secondary);
+      font-size: 0.85rem;
+    }
+
+    .channel-stats {
+      font-size: 0.78rem;
+      color: var(--yt-text-secondary);
+      margin-top: 2px;
+    }
+
+    .sub-btn {
+      margin-left: auto;
+      background-color: var(--yt-text-primary);
+      color: var(--yt-bg);
+      border: none;
+      padding: 8px 14px;
+      border-radius: 20px;
+      font-weight: 600;
+      font-size: 0.8rem;
+      cursor: pointer;
+    }
+
+    /* Feed & Video Publication Cards */
+    .feed-container {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 0 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .publication-card {
+      background-color: var(--yt-card-bg);
+      border-radius: var(--yt-radius);
+      overflow: hidden;
+      border: 1px solid var(--yt-border);
+      box-shadow: var(--yt-shadow);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    /* Thumbnail Wrapper */
+    .thumbnail-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background-color: #000;
+      cursor: pointer;
+      overflow: hidden;
+    }
+
+    .thumbnail-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+
+    .publication-card:hover .thumbnail-img {
+      transform: scale(1.03);
+    }
+
+    .duration-badge {
+      position: absolute;
+      bottom: 8px;
+      right: 8px;
+      background-color: var(--yt-badge-bg);
+      color: #fff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 2px 6px;
+      border-radius: 4px;
+      letter-spacing: 0.3px;
+    }
+
+    .play-overlay {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%) scale(0.9);
+      width: 56px;
+      height: 56px;
+      background-color: rgba(255, 0, 0, 0.9);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 1.3rem;
+      opacity: 0;
+      transition: all 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+    }
+
+    .thumbnail-wrapper:hover .play-overlay {
+      opacity: 1;
+      transform: translate(-50%, -50%) scale(1);
+    }
+
+    /* Card Details */
+    .card-content {
+      padding: 14px 14px 16px 14px;
+    }
+
+    .video-title {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--yt-text-primary);
+      margin-bottom: 6px;
+      line-height: 1.35;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .meta-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .meta-channel-avatar {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .meta-text {
+      font-size: 0.78rem;
+      color: var(--yt-text-secondary);
+    }
+
+    /* AI Summary Accordion / Section */
+    .summary-box {
+      background-color: var(--yt-surface);
+      border: 1px solid var(--yt-border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin-top: 10px;
+    }
+
+    .summary-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .summary-tag {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--yt-accent-blue);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .summary-tag i {
+      font-size: 0.85rem;
+    }
+
+    .summary-text {
+      font-size: 0.88rem;
+      color: var(--yt-text-primary);
+      margin-top: 10px;
+      line-height: 1.5;
+      white-space: pre-line;
+    }
+
+    .summary-text.collapsed {
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .expand-btn {
+      background: none;
+      border: none;
+      color: var(--yt-text-secondary);
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      margin-top: 8px;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+
+    }
+
+    /* Actions Bar */
+    .card-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid var(--yt-border);
+    }
+
+    .action-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .action-btn {
+      background-color: var(--yt-surface);
+      border: 1px solid var(--yt-border);
+      color: var(--yt-text-primary);
+      padding: 6px 12px;
+      border-radius: 18px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      transition: background-color 0.2s;
+    }
+
+    .action-btn:hover {
+      background-color: var(--yt-chip-bg);
+    }
+
+    .action-btn.primary {
+      background-color: var(--yt-red);
+      border-color: var(--yt-red);
+      color: white;
+    }
+
+    .action-btn.primary:hover {
+      background-color: var(--yt-red-hover);
+    }
+
+    /* Video Player Modal */
+    .modal-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-color: rgba(0, 0, 0, 0.85);
+      backdrop-filter: blur(8px);
+      z-index: 2000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease;
+      padding: 16px;
+    }
+
+    .modal-overlay.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .modal-container {
+      background-color: var(--yt-card-bg);
+      width: 100%;
+      max-width: 720px;
+      max-height: 90vh;
+      border-radius: var(--yt-radius);
+      overflow-y: auto;
+      border: 1px solid var(--yt-border);
+      box-shadow: 0 10px 40px rgba(0,0,0,0.8);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .modal-header {
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--yt-border);
+    }
+
+    .modal-title {
+      font-size: 0.95rem;
+      font-weight: 600;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 80%;
+    }
+
+    .player-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background-color: #000;
+    }
+
+    .player-wrapper iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    .modal-body {
+      padding: 16px;
+    }
+
+    /* Mobile Bottom Navigation */
+    .bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 56px;
+      background-color: var(--yt-bg);
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      border-top: 1px solid var(--yt-border);
+      z-index: 1000;
+    }
+
+    .nav-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: var(--yt-text-secondary);
+      text-decoration: none;
+      font-size: 0.68rem;
+      gap: 3px;
+      width: 25%;
+      height: 100%;
+      cursor: pointer;
+    }
+
+    .nav-item.active {
+      color: var(--yt-text-primary);
+    }
+
+    .nav-item i {
+      font-size: 1.15rem;
+    }
+
+    /* Empty state */
+    .no-results {
+      text-align: center;
+      padding: 40px 20px;
+      color: var(--yt-text-secondary);
+    }
+
+    .no-results i {
+      font-size: 2.5rem;
+      margin-bottom: 12px;
+      opacity: 0.5;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Header -->
+  <header>
+    <a href="#" class="brand">
+      <div class="brand-icon"><i class="fa-solid fa-play"></i></div>
+      <span>YouTube <span style="font-size: 0.7rem; color: var(--yt-red); font-weight: 800; text-transform: uppercase;">HugoNews</span></span>
+    </a>
+    <div class="header-actions">
+      <button class="icon-btn" id="toggleSearchBtn" title="Rechercher">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </button>
+      <button class="icon-btn" id="themeToggleBtn" title="Changer de thème">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+      <button class="icon-btn" title="Notifications">
+        <i class="fa-regular fa-bell"></i>
+      </button>
+      <div class="avatar">HD</div>
+    </div>
+  </header>
+
+  <!-- Search Bar Overlay -->
+  <div class="search-container" id="searchContainer">
+    <button class="icon-btn" id="closeSearchBtn">
+      <i class="fa-solid fa-arrow-left"></i>
+    </button>
+    <div class="search-input-wrapper">
+      <input type="text" id="searchInput" placeholder="Rechercher dans les actus ou le résumé...">
+    </div>
+    <button class="icon-btn" id="clearSearchBtn">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+  </div>
+
+  <!-- Category Chips Bar -->
+  <div class="chips-wrapper">
+    <button class="chip active" data-filter="all">Tout</button>
+    <button class="chip" data-filter="Actu">Actualités du jour</button>
+    <button class="chip" data-filter="Monde">International</button>
+    <button class="chip" data-filter="Politique">Politique</button>
+    <button class="chip" data-filter="Societe">Société</button>
+  </div>
+
+  <!-- Main Content Container -->
+  <main>
+    <!-- Channel Header Banner -->
+    <div class="channel-banner">
+      <img src="https://yt3.googleusercontent.com/ytc/AIdro9nJ402n5Bv49i1O31Fz7a_gV5W5r_Z9o8a_B-uA=s176-c-k-c0x00ffffff-no-rj" 
+           alt="HugoDécrypte" 
+           class="channel-avatar"
+           onerror="this.src='https://ui-avatars.com/api/?name=Hugo+Decrypte&background=ff0000&color=fff'">
+      <div class="channel-info">
+        <h2>HugoDécrypte <i class="fa-solid fa-circle-check verified-icon"></i></h2>
+        <div class="channel-stats">2,85 M d'abonnés • 5 nouvelles synthèses</div>
+      </div>
+      <button class="sub-btn">S'abonner</button>
+    </div>
+
+    <!-- Feed Container -->
+    <div class="feed-container" id="feedContainer">
+      <!-- Cards rendered via JS -->
+    </div>
+  </main>
+
+  <!-- Video Modal -->
+  <div class="modal-overlay" id="videoModal">
+    <div class="modal-container">
+      <div class="modal-header">
+        <div class="modal-title" id="modalTitle">Vidéo YouTube</div>
+        <button class="icon-btn" id="closeModalBtn">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="player-wrapper">
+        <iframe id="modalIframe" src="" allowfullscreen allow="autoplay; encrypted-media"></iframe>
+      </div>
+      <div class="modal-body">
+        <div class="summary-tag"><i class="fa-solid fa-sparkles"></i> Résumé & Analyse de la vidéo</div>
+        <div class="summary-text" id="modalSummaryText" style="margin-top: 10px; line-height: 1.6;"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom Navigation -->
+  <nav class="bottom-nav">
+    <div class="nav-item active">
+      <i class="fa-solid fa-house"></i>
+      <span>Accueil</span>
+    </div>
+    <div class="nav-item">
+      <i class="fa-solid fa-bolt"></i>
+      <span>Shorts</span>
+    </div>
+    <div class="nav-item">
+      <i class="fa-regular fa-folder-open"></i>
+      <span>Abonnements</span>
+    </div>
+    <div class="nav-item">
+      <i class="fa-regular fa-circle-user"></i>
+      <span>Vous</span>
+    </div>
+  </nav>
+
+  <!-- JavaScript Code -->
+  <script>
+    // Embedded Fallback Data (ensures seamless standalone playback even if fetch is blocked locally)
+    const fallbackPublications = [
+      {
+        "titre": "Ce qui va changer pour vous avec l’interdiction des réseaux aux jeunes",
+        "url_miniature": "https://img.youtube.com/vi/X_EQfUndRcI/maxresdefault.jpg",
+        "resume": "C'est une première en Europe. Le Parlement français a adopté ce mardi une loi interdisant les réseaux sociaux au moins de 15 ans qui devrai être appliqué dès la rentrée de septembre 2026.\n\nSelon eux, plutôt que d'interdire les réseaux sociaux, il faudrait surtout encadrer leur fonctionnement avec par exemple le scroll infini ou les notifications conçues pour capter l'attention. On suivra évidemment tout ça.\n\nLe gouvernement a notamment proposé d'instaurer la prison à perpétuité pour les auteurs de viol en série commis sur des mineurs de moins de 15 ans. Je vous mets le lien de la cagnotte en description si ça vous intéresse.",
+        "video_id": "X_EQfUndRcI",
+        "chaine": "HugoDécrypte - Actus du jour",
+        "duree": "10:15",
+        "date": "Récent"
+      },
+      {
+        "titre": "L’escalade militaire vient de franchir un cap entre le Japon et la Chine",
+        "url_miniature": "https://img.youtube.com/vi/A4HtRtOpnrA/maxresdefault.jpg",
+        "resume": "C'est une nouvelle escalade entre la Chine et le Japon. Le Japon accuse la Chine d'avoir mené un exercice de tir réel dans sa zone économique exclusive au large d'une de ces îles.\n\nLa Chine a dénoncé, je cite, une résurgence du militarisme japonais. On en a déjà parlé la semaine dernière, je vous mets des liens en description.\n\nSelon les estimations, cette mesure permettrait à un ménage moyen d'économiser 45 livres, soit environ 53 € par an. Prenez soin de vous, prenez soin de vos proches et je vous dis à plus tard.",
+        "video_id": "A4HtRtOpnrA",
+        "chaine": "HugoDécrypte - Actus du jour",
+        "duree": "10:15",
+        "date": "Récent"
+      },
+      {
+        "titre": "Tout vient de basculer au Moyen-Orient, explications",
+        "url_miniature": "https://img.youtube.com/vi/aJhwVlIWeag/maxresdefault.jpg",
+        "resume": "Les tensions entre l'Iran et les États-Unis montent encore d'un cran. Après la mort de trois soldats américains au Moyen-Orient, Donald Trump promet de faire payer l'Iran et multiplie les bombardements.\n\nCertains responsables républicains, donc le camp de Donald Trump, appellent désormais à aller jusqu'au bout et quelques élus évoquent même ouvertement un changement de régime en Iran. Le ministre a également indiqué que 111 personnes avaient été interpellées dans le cadre de ces incendies.\n\nDe son côté, le premier ministre israélien a accusé Zoran Mamdani de soutenir le Hammas et de détester les États-Unis. Prenez soin de vous, prenez soin de vos proches et je vous dis à plus tard.",
+        "video_id": "aJhwVlIWeag",
+        "chaine": "HugoDécrypte - Actus du jour",
+        "duree": "10:15",
+        "date": "Récent"
+      },
+      {
+        "titre": "Révélations sur le projet de Trump pour manipuler les élections",
+        "url_miniature": "https://img.youtube.com/vi/07eRYZcZ0P4/maxresdefault.jpg",
+        "resume": "Les prochaines élections américaines seront-elles complètement truquées ? Dans un important discours, Donald Trump a laissé entendre cette semaine qu'il pourrait contester les résultats des élections de mi-mandat qui sont prévues à la fin de l'année.\n\nCette loi, c'est le Save America Act. Par ailleurs, au-delà de cette fameuse loi, Trump a aussi récemment fait des coupes budgétaires dans l'administration fédérale américaine.\n\nAlors, cette annonce, elle intervient après une nouvelle nuit de frappe entre l'Iran et les États-Unis. Allez, prenez soin de vous, prenez soin de nos proches et on se dit donc à lundi pour le retour des actu.",
+        "video_id": "07eRYZcZ0P4",
+        "chaine": "HugoDécrypte - Actus du jour",
+        "duree": "10:15",
+        "date": "Récent"
+      },
+      {
+        "titre": "Les Ukrainiens manifestent contre Zelensky : explications",
+        "url_miniature": "https://img.youtube.com/vi/Xuum5LCgNhE/maxresdefault.jpg",
+        "resume": "Il s'agit de l'une des plus importantes contestations en Ukraine depuis le début de l'invasion russe à grande échelle en février 2022. Ce jeudi, des centaines de manifestants se sont rassemblés à KI, la capitale du pays et dans des grandes villes pour dénoncer un remanement du gouvernement par Volodimir Zelenski.\n\nBeaucoup d'observateurs soullignent par exemple que son style de direction inspiré des start-ups l'a fortement distingué des cadres ukrainiens, ce qui lui aurait mis à dos une partie de l'élite militaire traditionnelle du pays. À noté que 30 départements du centre et de l'est du pays avaient été placé en alerte orange aux orages pour la nuit de jeudi à vendredi par Météofrance qui a depuis levé partout sa vigilance orange ce vendredi matin.\n\nCes frappes dans la nuit ont fait 8 morts et 20 blessés selon le dernier bilan de l'agence de presse officielle iranienne Lirna et à noté que depuis le 22 juin, 38 personnes ont été tuées et plus de 400 blessés dans des bombardements américains en Iran sont le ministère de la santé iranien. Prenez soin de vous, prenez soin de vos proches et je vous dis à plus tard.",
+        "video_id": "Xuum5LCgNhE",
+        "chaine": "HugoDécrypte - Actus du jour",
+        "duree": "10:15",
+        "date": "Récent"
+      }
+    ];
+
+    let publications = [];
+
+    // Elements
+    const feedContainer = document.getElementById('feedContainer');
+    const searchContainer = document.getElementById('searchContainer');
+    const searchInput = document.getElementById('searchInput');
+    const toggleSearchBtn = document.getElementById('toggleSearchBtn');
+    const closeSearchBtn = document.getElementById('closeSearchBtn');
+    const clearSearchBtn = document.getElementById('clearSearchBtn');
+    const themeToggleBtn = document.getElementById('themeToggleBtn');
+    const videoModal = document.getElementById('videoModal');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalIframe = document.getElementById('modalIframe');
+    const modalSummaryText = document.getElementById('modalSummaryText');
+    const closeModalBtn = document.getElementById('closeModalBtn');
+    const chips = document.querySelectorAll('.chip');
+
+    // Theme toggle
+    let isDark = true;
+    themeToggleBtn.addEventListener('click', () => {
+      isDark = !isDark;
+      document.documentElement.setAttribute('data-theme', isDark ? 'dark' : 'light');
+      themeToggleBtn.querySelector('i').className = isDark ? 'fa-solid fa-moon' : 'fa-solid fa-sun';
+    });
+
+    // Search Toggle
+    toggleSearchBtn.addEventListener('click', () => {
+      searchContainer.classList.add('active');
+      searchInput.focus();
+    });
+
+    closeSearchBtn.addEventListener('click', () => {
+      searchContainer.classList.remove('active');
+      searchInput.value = '';
+      renderFeed(publications);
+    });
+
+    clearSearchBtn.addEventListener('click', () => {
+      searchInput.value = '';
+      searchInput.focus();
+      renderFeed(publications);
+    });
+
+    searchInput.addEventListener('input', (e) => {
+      const q = e.target.value.toLowerCase().strip ? e.target.value.toLowerCase().trim() : e.target.value.toLowerCase();
+      if (!q) {
+        renderFeed(publications);
+        return;
+      }
+      const filtered = publications.filter(p => 
+        p.titre.toLowerCase().includes(q) || p.resume.toLowerCase().includes(q)
+      );
+      renderFeed(filtered);
+    });
+
+    // Filter Chips
+    chips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        chips.forEach(c => c.classList.remove('active'));
+        chip.classList.add('active');
+        const filter = chip.getAttribute('data-filter');
+        if (filter === 'all') {
+          renderFeed(publications);
+        } else {
+          const filtered = publications.filter(p => 
+            p.titre.toLowerCase().includes(filter.toLowerCase()) || 
+            p.resume.toLowerCase().includes(filter.toLowerCase())
+          );
+          renderFeed(filtered);
+        }
+      });
+    });
+
+    // Modal Control
+    function openModal(pub) {
+      modalTitle.innerText = pub.titre;
+      modalIframe.src = `https://www.youtube.com/embed/${pub.video_id}?autoplay=1`;
+      modalSummaryText.innerText = pub.resume;
+      videoModal.classList.add('active');
+    }
+
+    closeModalBtn.addEventListener('click', () => {
+      videoModal.classList.remove('active');
+      modalIframe.src = '';
+    });
+
+    videoModal.addEventListener('click', (e) => {
+      if (e.target === videoModal) {
+        videoModal.classList.remove('active');
+        modalIframe.src = '';
+      }
+    });
+
+    // Render Cards Function
+    function renderFeed(items) {
+      if (!items || items.length === 0) {
+        feedContainer.innerHTML = `
+          <div class="no-results">
+            <i class="fa-solid fa-film"></i>
+            <p>Aucune publication trouvée</p>
+          </div>
+        `;
+        return;
+      }
+
+      feedContainer.innerHTML = items.map((pub, idx) => `
+        <article class="publication-card">
+          <!-- Thumbnail -->
+          <div class="thumbnail-wrapper" onclick="openModalByIndex(${idx})">
+            <img src="${pub.url_miniature}" alt="${pub.titre}" class="thumbnail-img" onerror="this.src='https://img.youtube.com/vi/${pub.video_id}/hqdefault.jpg'">
+            <span class="duration-badge">${pub.duree || '10:15'}</span>
+            <div class="play-overlay">
+              <i class="fa-solid fa-play"></i>
+            </div>
+          </div>
+
+          <!-- Card Content -->
+          <div class="card-content">
+            <div class="meta-row">
+              <img src="https://yt3.googleusercontent.com/ytc/AIdro9nJ402n5Bv49i1O31Fz7a_gV5W5r_Z9o8a_B-uA=s176-c-k-c0x00ffffff-no-rj" 
+                   alt="HugoDécrypte" 
+                   class="meta-channel-avatar"
+                   onerror="this.src='https://ui-avatars.com/api/?name=Hugo+Decrypte&background=ff0000&color=fff'">
+              <div>
+                <h3 class="video-title" onclick="openModalByIndex(${idx})" style="cursor: pointer;">${pub.titre}</h3>
+                <div class="meta-text">
+                  ${pub.chaine || 'HugoDécrypte'} • ${pub.date || 'Récent'}
+                </div>
+              </div>
+            </div>
+
+            <!-- AI Summary Box -->
+            <div class="summary-box">
+              <div class="summary-header" onclick="toggleSummary(${idx})">
+                <span class="summary-tag">
+                  <i class="fa-solid fa-wand-magic-sparkles"></i> Résumé de la vidéo
+                </span>
+                <button class="expand-btn" id="expandBtn_${idx}">
+                  Voir plus <i class="fa-solid fa-chevron-down"></i>
+                </button>
+              </div>
+              <div class="summary-text collapsed" id="summaryText_${idx}">
+                ${pub.resume}
+              </div>
+            </div>
+
+            <!-- Actions Bar -->
+            <div class="card-actions">
+              <div class="action-group">
+                <button class="action-btn">
+                  <i class="fa-regular fa-thumbs-up"></i> 14 k
+                </button>
+                <button class="action-btn">
+                  <i class="fa-regular fa-comment"></i> 850
+                </button>
+                <button class="action-btn" onclick="shareVideo('${pub.titre}')">
+                  <i class="fa-solid fa-share"></i> Partager
+                </button>
+              </div>
+              <button class="action-btn primary" onclick="openModalByIndex(${idx})">
+                <i class="fa-solid fa-play"></i> Regarder
+              </button>
+            </div>
+          </div>
+        </article>
+      `).join('');
+
+      // Store window items reference for indices
+      window.currentFeedItems = items;
+    }
+
+    window.openModalByIndex = function(index) {
+      if (window.currentFeedItems && window.currentFeedItems[index]) {
+        openModal(window.currentFeedItems[index]);
+      }
+    };
+
+    window.toggleSummary = function(index) {
+      const summaryEl = document.getElementById(`summaryText_${index}`);
+      const btnEl = document.getElementById(`expandBtn_${index}`);
+      if (summaryEl.classList.contains('collapsed')) {
+        summaryEl.classList.remove('collapsed');
+        btnEl.innerHTML = 'Réduire <i class="fa-solid fa-chevron-up"></i>';
+      } else {
+        summaryEl.classList.add('collapsed');
+        btnEl.innerHTML = 'Voir plus <i class="fa-solid fa-chevron-down"></i>';
+      }
+    };
+
+    window.shareVideo = function(title) {
+      if (navigator.share) {
+        navigator.share({
+          title: title,
+          text: `Découvre le résumé YouTube : ${title}`,
+          url: window.location.href
+        }).catch(() => {});
+      } else {
+        alert(`Lien du résumé copié pour : "${title}"`);
+      }
+    };
+
+    // Load Data (fetch publications.json or fallback)
+    async function initData() {
+      try {
+        const resp = await fetch('publications.json');
+        if (resp.ok) {
+          publications = await resp.json();
+          console.log('publications.json loaded via fetch');
+        } else {
+          publications = fallbackPublications;
+        }
+      } catch (err) {
+        console.log('Using fallback publications:', err);
+        publications = fallbackPublications;
+      }
+      renderFeed(publications);
+    }
+
+    initData();
+  </script>
+</body>
+</html>
