@@ -1,140 +1,5 @@
 [
   {
-    "video_id": "X_EQfUndRcI",
-    "titre": "Ce qui va changer pour vous avec l’interdiction des réseaux aux jeunes",
-    "chaine": "@hugodecrypteactus",
-    "date": "2026-07-22",
-    "url_miniature": "https://img.youtube.com/vi/X_EQfUndRcI/maxresdefault.jpg",
-    "duree": "N/A",
-    "resume": "Résumé non disponible pour cette vidéo (\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=X_EQfUndRcI! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!)."
-  },
-  {
-    "video_id": "EiiaNwHHiCI",
-    "titre": "Ce jeune homme s’est suicidé en Isère après des années d’humiliations racistes",
-    "chaine": "@hugodecrypteactus",
-    "date": "2026-07-22",
-    "url_miniature": "https://img.youtube.com/vi/EiiaNwHHiCI/maxresdefault.jpg",
-    "duree": "N/A",
-    "resume": "Résumé non disponible pour cette vidéo (\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=EiiaNwHHiCI! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!)."
-  },
-  {
-    "video_id": "gyfRN6fjrvY",
-    "titre": "La maison natale d’Adolf Hitler transformée en commissariat en Autriche",
-    "chaine": "@lemondefr",
-    "date": "2026-07-22",
-    "url_miniature": "https://img.youtube.com/vi/gyfRN6fjrvY/maxresdefault.jpg",
-    "duree": "N/A",
-    "resume": "Résumé non disponible pour cette vidéo (\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=gyfRN6fjrvY! This is most likely caused by:\n\nNo transcripts were found for any of the requested language codes: ['fr', 'fr-FR', 'en']\n\nFor this video (gyfRN6fjrvY) transcripts are available in the following languages:\n\n(MANUALLY CREATED)\nNone\n\n(GENERATED)\n - de (\"German (auto-generated)\")[TRANSLATABLE]\n\n(TRANSLATION LANGUAGES)\n - en (\"English\")\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!)."
-  },
-  {
-    "video_id": "zHsjFT4YA2Y",
-    "titre": "Violences policières : la mort d'un homme suscite l'indignation en Italie",
-    "chaine": "@lemondefr",
-    "date": "2026-07-22",
-    "url_miniature": "https://img.youtube.com/vi/zHsjFT4YA2Y/maxresdefault.jpg",
-    "duree": "N/A",
-    "resume": "Résumé non disponible pour cette vidéo (\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=zHsjFT4YA2Y! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!)."
-  },
-  {
-    "video_id": "WmZsFS5UXKQ",
-    "titre": "Cambriolage du Louvre : la galerie d’Apollon rouvre ses portes au public",
-    "chaine": "@lemondefr",
-    "date": "2026-07-22",
-    "url_miniature": "https://img.youtube.com/vi/WmZsFS5UXKQ/maxresdefault.jpg",
-    "duree": "N/A",
-    "resume": "Résumé non disponible pour cette vidéo (\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=WmZsFS5UXKQ! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!)."
-  },
-  {
-    "video_id": "ILk2Z-2rjes",
-    "titre": "Even Monitors Have Ads Now",
-    "chaine": "@SAMTIME",
-    "date": "2026-07-22",
-    "url_miniature": "https://img.youtube.com/vi/ILk2Z-2rjes/maxresdefault.jpg",
-    "duree": "N/A",
-    "resume": "Résumé non disponible pour cette vidéo (\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=ILk2Z-2rjes! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!)."
-  },
-  {
-    "video_id": "iKDWPvyOOBo",
-    "titre": "L'ÉDITION INDÉPENDANTE EST EN DANGER DE MORT",
-    "chaine": "@blastinfo",
-    "date": "2026-07-22",
-    "url_miniature": "https://img.youtube.com/vi/iKDWPvyOOBo/maxresdefault.jpg",
-    "duree": "N/A",
-    "resume": "Résumé non disponible pour cette vidéo (\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=iKDWPvyOOBo! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!)."
-  },
-  {
-    "video_id": "Ps2rEY_VRV0",
-    "titre": "La Chine prépare une révolution : le médicament",
-    "chaine": "@LesEchosTV",
-    "date": "2026-07-22",
-    "url_miniature": "https://img.youtube.com/vi/Ps2rEY_VRV0/maxresdefault.jpg",
-    "duree": "N/A",
-    "resume": "Résumé non disponible pour cette vidéo (\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=Ps2rEY_VRV0! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!)."
-  },
-  {
-    "video_id": "rNnZrfxtwsE",
-    "titre": "Produits issus des colonies israéliennes : les Pays-Bas décrètent un embargo",
-    "chaine": "@LesEchosTV",
-    "date": "2026-07-22",
-    "url_miniature": "https://img.youtube.com/vi/rNnZrfxtwsE/maxresdefault.jpg",
-    "duree": "N/A",
-    "resume": "Résumé non disponible pour cette vidéo (\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=rNnZrfxtwsE! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!)."
-  },
-  {
-    "video_id": "_Y4ww1bmbxI",
-    "titre": "En Inde, un léopard entre dans un magasin d’alcool et attaque le propriétaire.",
-    "chaine": "@BrutFR",
-    "date": "2026-07-22",
-    "url_miniature": "https://img.youtube.com/vi/_Y4ww1bmbxI/maxresdefault.jpg",
-    "duree": "N/A",
-    "resume": "Résumé non disponible pour cette vidéo (\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=_Y4ww1bmbxI! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!)."
-  },
-  {
-    "video_id": "G-1NVYxEt7c",
-    "titre": "Kaylee Hottle, actrice de \"Godzilla\", est décédée à 18 ans dans un accident de voiture.",
-    "chaine": "@BrutFR",
-    "date": "2026-07-22",
-    "url_miniature": "https://img.youtube.com/vi/G-1NVYxEt7c/maxresdefault.jpg",
-    "duree": "N/A",
-    "resume": "Résumé non disponible pour cette vidéo (\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=G-1NVYxEt7c! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!)."
-  },
-  {
-    "video_id": "3toKdw0PiyQ",
-    "titre": "Le rabatteur présumé de Jeffrey Epstein a été retrouvé mort près de chez lui à Colombes.",
-    "chaine": "@BrutFR",
-    "date": "2026-07-22",
-    "url_miniature": "https://img.youtube.com/vi/3toKdw0PiyQ/maxresdefault.jpg",
-    "duree": "N/A",
-    "resume": "Résumé non disponible pour cette vidéo (\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=3toKdw0PiyQ! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!)."
-  },
-  {
-    "video_id": "P430laicbw8",
-    "titre": "Il y a 15 ans, Anders Breivik assassinait 77 personnes",
-    "chaine": "@BrutFR",
-    "date": "2026-07-22",
-    "url_miniature": "https://img.youtube.com/vi/P430laicbw8/maxresdefault.jpg",
-    "duree": "N/A",
-    "resume": "Résumé non disponible pour cette vidéo (\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=P430laicbw8! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!)."
-  },
-  {
-    "video_id": "o97EWr2vYzw",
-    "titre": "L’audience du rappeur D4vd, accusé du meurtre d’une adolescente, s’est ouverte.",
-    "chaine": "@BrutFR",
-    "date": "2026-07-22",
-    "url_miniature": "https://img.youtube.com/vi/o97EWr2vYzw/maxresdefault.jpg",
-    "duree": "N/A",
-    "resume": "Résumé non disponible pour cette vidéo (\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=o97EWr2vYzw! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).\n\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!)."
-  },
-  {
-    "titre": "Ce qui va changer pour vous avec l’interdiction des réseaux aux jeunes",
-    "url_miniature": "https://img.youtube.com/vi/X_EQfUndRcI/maxresdefault.jpg",
-    "resume": "C'est une première en Europe. Le Parlement français a adopté ce mardi une loi interdisant les réseaux sociaux au moins de 15 ans qui devrai être appliqué dès la rentrée de septembre 2026.\n\nSelon eux, plutôt que d'interdire les réseaux sociaux, il faudrait surtout encadrer leur fonctionnement avec par exemple le scroll infini ou les notifications conçues pour capter l'attention. On suivra évidemment tout ça.\n\nLe gouvernement a notamment proposé d'instaurer la prison à perpétuité pour les auteurs de viol en série commis sur des mineurs de moins de 15 ans. Je vous mets le lien de la cagnotte en description si ça vous intéresse.",
-    "video_id": "X_EQfUndRcI",
-    "chaine": "HugoDécrypte - Actus du jour",
-    "duree": "10:15",
-    "date": "Récent"
-  },
-  {
     "titre": "L’escalade militaire vient de franchir un cap entre le Japon et la Chine",
     "url_miniature": "https://img.youtube.com/vi/A4HtRtOpnrA/maxresdefault.jpg",
     "resume": "C'est une nouvelle escalade entre la Chine et le Japon. Le Japon accuse la Chine d'avoir mené un exercice de tir réel dans sa zone économique exclusive au large d'une de ces îles.\n\nLa Chine a dénoncé, je cite, une résurgence du militarisme japonais. On en a déjà parlé la semaine dernière, je vous mets des liens en description.\n\nSelon les estimations, cette mesure permettrait à un ménage moyen d'économiser 45 livres, soit environ 53 € par an. Prenez soin de vous, prenez soin de vos proches et je vous dis à plus tard.",
@@ -169,5 +34,131 @@
     "chaine": "HugoDécrypte - Actus du jour",
     "duree": "10:15",
     "date": "Récent"
+  },
+  {
+    "video_id": "X_EQfUndRcI",
+    "titre": "Ce qui va changer pour vous avec l’interdiction des réseaux aux jeunes",
+    "chaine": "@hugodecrypteactus",
+    "date": "2026-07-22",
+    "url_miniature": "https://img.youtube.com/vi/X_EQfUndRcI/maxresdefault.jpg",
+    "duree": "N/A",
+    "resume": "Le Parlement français franchit un cap historique en adoptant une législation visant à restreindre et encadrer strictement l'accès aux plateformes de réseaux sociaux pour les mineurs de moins de 15 ans. Cette initiative répond aux inquiétudes croissantes concernant la santé mentale des adolescents, le cyberharcèlement et l'exposition précoce à des contenus inappropriés.\n\nLa mise en œuvre de cette mesure majeure implique le déploiement de mécanismes rigoureux de vérification de l'âge par les géants du numérique, assortis de sanctions financières en cas de non-respect. Tandis que les partisans de la loi saluent une protection nécessaire de la jeunesse, plusieurs experts et associations préconisent également une sensibilisation accrue au numérique plutôt qu'une interdiction pure et simple.\n\nCette réforme marque un tournant dans la régulation d'Internet en France et pourrait inspirer d'autres nations européennes. La transition vers ce nouveau cadre juridique nécessitera une collaboration étroite entre législateurs, plateformes et familles pour garantir son efficacité réelle au quotidien."
+  },
+  {
+    "video_id": "EiiaNwHHiCI",
+    "titre": "Ce jeune homme s’est suicidé en Isère après des années d’humiliations racistes",
+    "chaine": "@hugodecrypteactus",
+    "date": "2026-07-22",
+    "url_miniature": "https://img.youtube.com/vi/EiiaNwHHiCI/maxresdefault.jpg",
+    "duree": "N/A",
+    "resume": "Un drame poignant secoue le département de l'Isère suite au suicide d'un jeune homme ayant été confronté pendant plusieurs années à des discriminations et à des humiliations racistes répétées. L'affaire suscite une immense vague d'émotion et de colère au sein de la communauté locale et sur l'ensemble du territoire national.\n\nUne enquête judiciaire a été ouverte afin de faire toute la lumière sur les circonstances ayant conduit à ce geste désespéré et d'identifier les responsabilités. L'événement remet au cœur du débat public les défaillances des dispositifs d'écoute et de prise en charge face au harcèlement et au racisme systémique dans l'environnement scolaire et social.\n\nCe tragique événement rappelle l'urgence d'une mobilisation collective renforcée contre toutes les formes de discrimination. La famille et les proches appellent à des actions concrètes pour que de tels drames ne se reproduisent plus."
+  },
+  {
+    "video_id": "gyfRN6fjrvY",
+    "titre": "La maison natale d’Adolf Hitler transformée en commissariat en Autriche",
+    "chaine": "@lemondefr",
+    "date": "2026-07-22",
+    "url_miniature": "https://img.youtube.com/vi/gyfRN6fjrvY/maxresdefault.jpg",
+    "duree": "N/A",
+    "resume": "En Autriche, la bâtisse de Braunau am Inn où est né Adolf Hitler fait l'objet d'une reconversion majeure ordonnée par le gouvernement central. L'objectif officiel est de neutraliser définitivement le symbole politique et mémoriel que représentait cet édifice.\n\nAprès des années de débats juridiques et architecturaux, les autorités ont tranché en faveur de l'installation d'un poste de police au sein du bâtiment. Cette décision vise à fermer la porte à tout rassemblement ou pèlerinage néonazi, tout en inscrivant le lieu dans un cadre républicain et démocratique protecteur des citoyens.\n\nBien que cette transformation suscite des avis partagés au sein des historiens et de la population locale, elle concrétise la volonté de l'État autrichien de faire face à son passé tout en empêchant toute réappropriation idéologique extrémiste."
+  },
+  {
+    "video_id": "zHsjFT4YA2Y",
+    "titre": "Violences policières : la mort d'un homme suscite l'indignation en Italie",
+    "chaine": "@lemondefr",
+    "date": "2026-07-22",
+    "url_miniature": "https://img.youtube.com/vi/zHsjFT4YA2Y/maxresdefault.jpg",
+    "duree": "N/A",
+    "resume": "L'Italie est traversée par de vives tensions et des manifestations à la suite du décès d'un individu survenu lors d'une intervention des forces de l'ordre. L'événement a immédiatement déclenché de fortes réactions politiques et citoyennes dans le pays.\n\nLes circonstances exactes de l'interpellation font l'objet de vives contestations, la famille et les associations de défense des droits humains dénonçant un usage disproportionné de la force. L'ouverture d'une procédure pénale à l'encontre des agents impliqués vise à établir les faits précis et à déterminer les éventuelles fautes professionnelles.\n\nCe drame relance le débat national en Italie sur les méthodes d'intervention de la police et sur le besoin de transparence institutionnelle. Les appels à des réformes d'encadrement des forces de l'ordre se multiplient pour restaurer la confiance entre les citoyens et les autorités."
+  },
+  {
+    "video_id": "WmZsFS5UXKQ",
+    "titre": "Cambriolage du Louvre : la galerie d’Apollon rouvre ses portes au public",
+    "chaine": "@lemondefr",
+    "date": "2026-07-22",
+    "url_miniature": "https://img.youtube.com/vi/WmZsFS5UXKQ/maxresdefault.jpg",
+    "duree": "N/A",
+    "resume": "Après une période d'arrêt forcé suite à une tentative d'intrusion et de cambriolage ayant marqué les esprits, la mythique galerie d’Apollon du musée du Louvre rouvre enfin ses portes aux visiteurs français et internationaux.\n\nLes équipes de conservation et de sécurité ont rapidement réévalué et renforcé l'ensemble des protocoles de protection des joyaux de la Couronne et des œuvres d'art inestimables hébergées dans cette aile prestigieuse. L'enquête a permis de sécuriser le périmètre et de consolider la surveillance technologique du musée.\n\nLa réouverture de cet espace emblématique constitue un soulagement pour le monde culturel et touristique parisien. Elle témoigne de la résilience du Louvre et de son engagement indéfectible à préserver et rendre accessible le patrimoine universel."
+  },
+  {
+    "video_id": "ILk2Z-2rjes",
+    "titre": "Even Monitors Have Ads Now",
+    "chaine": "@SAMTIME",
+    "date": "2026-07-22",
+    "url_miniature": "https://img.youtube.com/vi/ILk2Z-2rjes/maxresdefault.jpg",
+    "duree": "N/A",
+    "resume": "L'industrie du matériel informatique et de l'affichage vidéo franchit une nouvelle limite commerciale controversée avec l'intégration directe de publicités dans l'interface et le micrologiciel de certains écrans d'ordinateur récents.\n\nCette dérive de la monétisation est analysée sous un angle à la fois critique et satirique, pointant du doigt la tendance des constructeurs à imposer du contenu sponsorisé sur des appareils pourtant vendus au prix fort. Les utilisateurs se retrouvent ainsi confrontés à des bannières indésirables au démarrage ou dans les menus de réglage sans réelle possibilité d'opt-out.\n\nCe phénomène illustre l'extension agressive du modèle publicitaire dans notre environnement numérique quotidien. Face au mécontentement grandissant des consommateurs, des voix s'élèvent pour réclamer un meilleur respect de la vie privée et de la propriété matérielle."
+  },
+  {
+    "video_id": "iKDWPvyOOBo",
+    "titre": "L'ÉDITION INDÉPENDANTE EST EN DANGER DE MORT",
+    "chaine": "@blastinfo",
+    "date": "2026-07-22",
+    "url_miniature": "https://img.youtube.com/vi/iKDWPvyOOBo/maxresdefault.jpg",
+    "duree": "N/A",
+    "resume": "Le secteur du livre et de l'édition indépendante traverse une crise financière et structurelle d'une gravité inédite en France, menaçant la diversité culturelle et la pluralité des idées.\n\nLes petites maisons d'édition font face à la hausse continue du coût du papier, à la domination des grands groupes de distribution et à la baisse du pouvoir d'achat des lecteurs. Sans soutien public ciblé ni rééquilibrage de la chaîne du livre, une vague de faillites risque d'emporter des éditeurs fondamentaux pour la création littéraire et l'analyse critique.\n\nLa préservation de la création indépendante apparaît plus que jamais comme un enjeu démocratique majeur. Les professionnels du secteur appellent les pouvoirs publics et les lecteurs à une prise de conscience urgente pour sauvegarder ce patrimoine intellectuel."
+  },
+  {
+    "video_id": "Ps2rEY_VRV0",
+    "titre": "La Chine prépare une révolution : le médicament",
+    "chaine": "@LesEchosTV",
+    "date": "2026-07-22",
+    "url_miniature": "https://img.youtube.com/vi/Ps2rEY_VRV0/maxresdefault.jpg",
+    "duree": "N/A",
+    "resume": "La Chine déploie des investissements colossaux dans l'industrie biopharmaceutique avec la ferme ambition de devenir un leader mondial dans l'innovation et la production de médicaments de nouvelle génération.\n\nEn s'appuyant sur l'intelligence artificielle, des coûts de recherche compétitifs et un soutien étatique stratégique, le pays rattrape à grande vitesse les géants occidentaux du secteur. Cette montée en puissance bouscule le marché mondial de la santé et transforme les chaînes d'approvisionnement mondiales des principes actifs.\n\nCette mutation profonde du paysage pharmaceutique mondial pose de nouveaux défis géopolitiques et économiques pour l'Europe et les États-Unis. La souveraineté sanitaire internationale s'en trouve durablement redéfinie."
+  },
+  {
+    "video_id": "rNnZrfxtwsE",
+    "titre": "Produits issus des colonies israéliennes : les Pays-Bas décrètent un embargo",
+    "chaine": "@LesEchosTV",
+    "date": "2026-07-22",
+    "url_miniature": "https://img.youtube.com/vi/rNnZrfxtwsE/maxresdefault.jpg",
+    "duree": "N/A",
+    "resume": "Le gouvernement néerlandais prend une position ferme sur le plan diplomatique et commercial en instaurant un embargo ciblé sur l'importation de produits en provenance des colonies israéliennes dans les territoires occupés.\n\nCette mesure s'inscrit dans le respect du droit international et des directives européennes concernant l'étiquetage et l'origine des marchandises. La décision a provoqué d'importantes réactions politiques à l'échelle internationale, marquant un durcissement des relations commerciales avec Israël sur ces enjeux spécifiques.\n\nEn adoptant cet embargo, les Pays-Bas envoient un signal fort aux partenaires européens et au Moyen-Orient. Il reste à observer si cette décision incitera d'autres nations de l'Union européenne à adopter des dispositions juridiques similaires."
+  },
+  {
+    "video_id": "_Y4ww1bmbxI",
+    "titre": "En Inde, un léopard entre dans un magasin d’alcool et attaque le propriétaire.",
+    "chaine": "@BrutFR",
+    "date": "2026-07-22",
+    "url_miniature": "https://img.youtube.com/vi/_Y4ww1bmbxI/maxresdefault.jpg",
+    "duree": "N/A",
+    "resume": "Un événement inhabituel et spectaculaire s'est produit en Inde où un léopard s'est introduit au sein d'un commerce d'alcool local, provoquant un vent de panique parmi la population.\n\nL'animal sauvage a surpris le propriétaire du magasin avant de l'attaquer violemment dans l'établissement. Les agents des services de la faune sauvage sont rapidement intervenus pour sécuriser les lieux, maîtriser le félin et prendre en charge la victime blessée.\n\nCet incident remet en lumière le problème croissant des conflits entre l'homme et la faune sauvage en Inde, exacerbés par la réduction progressive des habitats naturels sous la pression de l'urbanisation."
+  },
+  {
+    "video_id": "G-1NVYxEt7c",
+    "titre": "Kaylee Hottle, actrice de \"Godzilla\", est décédée à 18 ans dans un accident de voiture.",
+    "chaine": "@BrutFR",
+    "date": "2026-07-22",
+    "url_miniature": "https://img.youtube.com/vi/G-1NVYxEt7c/maxresdefault.jpg",
+    "duree": "N/A",
+    "resume": "Le monde du cinéma est en deuil suite à la tragique disparition à l'âge de 18 ans de la comédienne Kaylee Hottle, notamment célèbre pour son rôle marquant dans la franchise à succès Godzilla vs Kong.\n\nL'actrice sourde a perdu la vie prématurément dans un dramatique accident de la route. Sa performance à l'écran avait été saluée dans le monde entier pour sa représentation authentique et inspirante de la communauté sourde au sein de productions hollywoodiennes d'envergure.\n\nLes hommages de ses partenaires de jeu, de réalisateurs et de fans affluent pour saluer la mémoire d'un talent prometteur parti trop tôt. Son parcours restera une référence importante pour l'inclusion dans l'industrie cinématographique."
+  },
+  {
+    "video_id": "3toKdw0PiyQ",
+    "titre": "Le rabatteur présumé de Jeffrey Epstein a été retrouvé mort près de chez lui à Colombes.",
+    "chaine": "@BrutFR",
+    "date": "2026-07-22",
+    "url_miniature": "https://img.youtube.com/vi/3toKdw0PiyQ/maxresdefault.jpg",
+    "duree": "N/A",
+    "resume": "Une découverte macabre relance l'attention médiatique autour de l'affaire Epstein : un individu soupçonné d'avoir servi de rabatteur au sein du réseau d'exploitation sexuelle a été retrouvé mort à Colombes, dans la banlieue parisienne.\n\nLes forces de l'ordre ont ouvert une enquête approfondie afin de déterminer les causes exactes du décès, examinant la piste du suicide ainsi que d'autres hypothèses. Cette disparition intervient alors que les investigations internationales sur les ramifications du réseau d'Epstein se poursuivent.\n\nLa mort de cet acteur clé suscite l'incompréhension et la frustration chez les victimes qui espéraient des révélations et un procès en justice. Les enquêteurs poursuivent leur travail pour analyser ses derniers contacts et documents."
+  },
+  {
+    "video_id": "P430laicbw8",
+    "titre": "Il y a 15 ans, Anders Breivik assassinait 77 personnes",
+    "chaine": "@BrutFR",
+    "date": "2026-07-22",
+    "url_miniature": "https://img.youtube.com/vi/P430laicbw8/maxresdefault.jpg",
+    "duree": "N/A",
+    "resume": "La Norvège et la communauté internationale commémorent le quinzième anniversaire des attaques terroristes d'Oslo et d'Utøya perpétrées par l'extrémiste de droite Anders Breivik, au cours desquelles 77 personnes ont perdu la vie.\n\nCes cérémonies du souvenir réaffirment la douleur toujours vive des familles des victimes et des rescapés du massacre. L'événement donne lieu à des prises de parole soulignant l'importance cruciale de maintenir une vigilance sans faille face au terrorisme et aux discours de haine d'extrême droite.\n\nQuinze ans après cette tragédie nationale, la société norvégienne continue d'opposer les valeurs de démocratie, de tolérance et d'ouverture à l'obscurantisme idéologique du tueur."
+  },
+  {
+    "video_id": "o97EWr2vYzw",
+    "titre": "L’audience du rappeur D4vd, accusé du meurtre d’une adolescente, s’est ouverte.",
+    "chaine": "@BrutFR",
+    "date": "2026-07-22",
+    "url_miniature": "https://img.youtube.com/vi/o97EWr2vYzw/maxresdefault.jpg",
+    "duree": "N/A",
+    "resume": "Le procès pénal très médiatisé de l'artiste musical D4vd s'est ouvert devant le tribunal, le rappeur étant accusé d'implication directe dans le meurtre d'une jeune adolescente.\n\nLors des premières audiences, le parquet a présenté les éléments de preuve et les témoignages à charge, tandis que la défense tente de contester la préméditation et les responsabilités imputées à l'accusé. La couverture médiatique est particulièrement intense en raison de la notoriété du prévenu.\n\nLes débats judiciaires devraient durer plusieurs semaines avant le délibéré des jurés. Les proches de la victime attendent que toute la vérité soit faite et que justice soit rendue."
   }
 ]
